@@ -7,4 +7,4 @@ Here is the basic server folder structure:
   * \<Name Version v>
     * \<content> (files and folders)
     * \<.delta_to>
-      * <version target>.zip (contains the delta from the version v to the target version)
+      * \<version target>.zip (contains the delta from the version v to the target version)
