@@ -6,5 +6,5 @@ Here is the basic server folder structure:
   * latest.zip (content of the latest version in one zip)
   * \<Name Version v>
     * \<content> (files and folders)
-    * .delta_to (folder)
+    * .delta_to
       * \<version target>.zip (contains the delta from the version v to the target version)
