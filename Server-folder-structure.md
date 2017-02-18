@@ -5,7 +5,7 @@ Here is the basic server folder structure:
   * info.json (contains url, latest_version)
   * .version (text file with a list of processed/available versions)
   * latest.tar.xz (content of the latest version in one compressed file)
-  * __patches__
+  * \_\_patches__
     * \<version from>_to_\<version to>.tar.xz (contains the delta from the version v to the target version)
   * \<Name Version v>
     * \<content> (files and folders)
