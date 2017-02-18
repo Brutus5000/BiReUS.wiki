@@ -6,6 +6,6 @@ Here is the basic server folder structure:
   * .version (text file with a list of processed/available versions)
   * latest.tar.xz (content of the latest version in one compressed file)
   * \_\_patches__
-    * \<version from>_to_\<version to>.tar.xz (contains the delta from the version v to the target version)
+    * \<version from>\_to\_\<version to>.tar.xz (contains the delta from the version v to the target version)
   * \<Name Version v>
     * \<content> (files and folders)
