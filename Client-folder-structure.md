@@ -4,4 +4,4 @@ Here is the basic folder structure:
 * \<content> (any files and folders)
 * .bireus
   * info.json (containing url, latest_version, current_version)
-  * \<version source>\_to\_\<version target>.zip (many files that have been downloaded from server)
+  * \<version source>\_to\_\<version target>.tar.xz (many files that have been downloaded from server)
