@@ -24,7 +24,7 @@ The builtin strategies are:
   * minor versions can only be instant-patched between two major versions
 
 # Number crunching
-The following shows some calculations of different strategies.
+The following shows some calculations of different strategies for unidirectional patching. For bidirectional patching, just double the numbers.
 
 <table>
  <tr align="center">
