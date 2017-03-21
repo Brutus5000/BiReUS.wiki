@@ -48,169 +48,169 @@ The following shows some calculations of different strategies for unidirectional
   <td>2</td>
   <td>1</td>
   <td>1</td>
-  <td>2</td>
-  <td>2</td>
+  <td>1</td>
+  <td>1</td>
  </tr>
  <tr align="right">
   <td>3</td>
   <td>2</td>
   <td>3</td>
-  <td>6</td>
-  <td>6</td>
+  <td>3</td>
+  <td>3</td>
  </tr>
  <tr align="right">
   <td>4</td>
   <td>3</td>
   <td>6</td>
-  <td>12</td>
-  <td>12</td>
+  <td>6</td>
+  <td>6</td>
  </tr>
  <tr align="right">
   <td>5</td>
   <td>4</td>
   <td>10</td>
-  <td>20</td>
-  <td>20</td>
+  <td>10</td>
+  <td>10</td>
  </tr>
  <tr align="right">
   <td>6</td>
   <td>5</td>
   <td>15</td>
-  <td>30</td>
-  <td>22</td>
+  <td>15</td>
+  <td>11</td>
  </tr>
  <tr align="right">
   <td>7</td>
   <td>6</td>
   <td>21</td>
-  <td>42</td>
-  <td>26</td>
+  <td>21</td>
+  <td>13</td>
  </tr>
  <tr align="right">
   <td>8</td>
   <td>7</td>
   <td>28</td>
-  <td>56</td>
-  <td>32</td>
+  <td>28</td>
+  <td>16</td>
  </tr>
  <tr align="right">
   <td>9</td>
   <td>8</td>
   <td>36</td>
-  <td>72</td>
-  <td>40</td>
+  <td>36</td>
+  <td>20</td>
  </tr>
  <tr align="right">
   <td>10</td>
   <td>9</td>
   <td>45</td>
-  <td>90</td>
-  <td>52</td>
+  <td>45</td>
+  <td>26</td>
  </tr>
  <tr align="right">
   <td>11</td>
   <td>10</td>
   <td>55</td>
-  <td>92</td>
-  <td>54</td>
+  <td>46</td>
+  <td>27</td>
  </tr>
  <tr align="right">
   <td>12</td>
   <td>11</td>
   <td>66</td>
-  <td>96</td>
-  <td>58</td>
+  <td>48</td>
+  <td>29</td>
  </tr>
  <tr align="right">
   <td>13</td>
   <td>12</td>
   <td>78</td>
-  <td>102</td>
-  <td>64</td>
+  <td>51</td>
+  <td>32</td>
  </tr>
  <tr align="right">
   <td>14</td>
   <td>13</td>
   <td>91</td>
-  <td>110</td>
-  <td>72</td>
+  <td>55</td>
+  <td>36</td>
  </tr>
  <tr align="right">
   <td>15</td>
   <td>14</td>
   <td>105</td>
-  <td>120</td>
-  <td>86</td>
+  <td>60</td>
+  <td>43</td>
  </tr>
  <tr align="right">
   <td>20</td>
   <td>19</td>
   <td>190</td>
-  <td>202</td>
-  <td>122</td>
+  <td>101</td>
+  <td>61</td>
  </tr>
  <tr align="right">
   <td>25</td>
   <td>24</td>
   <td>300</td>
-  <td>232</td>
-  <td>160</td>
+  <td>116</td>
+  <td>80</td>
  </tr>
  <tr align="right">
   <td>30</td>
   <td>29</td>
   <td>435</td>
-  <td>316</td>
-  <td>200</td>
+  <td>158</td>
+  <td>100</td>
  </tr>
  <tr align="right">
   <td>40</td>
   <td>39</td>
   <td>780</td>
-  <td>432</td>
-  <td>286</td>
+  <td>216</td>
+  <td>143</td>
  </tr>
  <tr align="right">
   <td>50</td>
   <td>49</td>
   <td>1225</td>
-  <td>550</td>
-  <td>380</td>
+  <td>275</td>
+  <td>190</td>
  </tr>
  <tr align="right">
   <td>75</td>
   <td>74</td>
   <td>2775</td>
-  <td>822</td>
-  <td>650</td>
+  <td>411</td>
+  <td>325</td>
  </tr>
  <tr align="right">
   <td>100</td>
   <td>99</td>
   <td>4950</td>
-  <td>1170</td>
-  <td>970</td>
+  <td>585</td>
+  <td>485</td>
  </tr>
  <tr align="right">
   <td>125</td>
   <td>124</td>
   <td>7750</td>
-  <td>1462</td>
-  <td>1340</td>
+  <td>731</td>
+  <td>670</td>
  </tr>
  <tr align="right">
   <td>150</td>
   <td>149</td>
   <td>11175</td>
-  <td>1840</td>
-  <td>1760</td>
+  <td>920</td>
+  <td>880</td>
  </tr>
  <tr align="right">
   <td>175</td>
   <td>174</td>
   <td>15225</td>
-  <td>2152</td>
-  <td>2230</td>
+  <td>1076</td>
+  <td>1115</td>
  </tr>
  <tr align="right">
   <td>200</td>
@@ -223,28 +223,28 @@ The following shows some calculations of different strategies for unidirectional
   <td>250</td>
   <td>249</td>
   <td>31125</td>
-  <td>3330</td>
-  <td>3940</td>
+  <td>1280</td>
+  <td>1375</td>
  </tr>
  <tr align="right">
   <td>300</td>
   <td>299</td>
   <td>44850</td>
-  <td>4150</td>
-  <td>5330</td>
+  <td>2075</td>
+  <td>2665</td>
  </tr>
  <tr align="right">
   <td>400</td>
   <td>399</td>
   <td>79800</td>
-  <td>5940</td>
-  <td>8710</td>
+  <td>2970</td>
+  <td>4355</td>
  </tr>
  <tr align="right">
   <td>500</td>
   <td>499</td>
   <td>124750</td>
-  <td>7930</td>
-  <td>12890</td>
+  <td>3965</td>
+  <td>6445</td>
  </tr>
 </table>
