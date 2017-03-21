@@ -1,5 +1,8 @@
 Welcome to the BiReUS wiki!
 
+## Manual
+* Introduction to [[patching strategies|Patching-strategies]]
+
 ## Technical specification
 * File format
   * [[.bireus (Client)|.bireus-file-specification]]
