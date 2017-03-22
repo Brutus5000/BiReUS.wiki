@@ -48,15 +48,35 @@ Let's see an example with a major version for every 10th patch.
 ## How many patches does the server create?
 
 ### Theory
+**If you are not interested in computational theory, you can also just look up the numbers in the next section.**
+
 If we abstract from some specialties like the first version not requiring a patch, we can calculate the upper bound (and as you will see it's very near the real numbers).
 
 | Strategy | Complexity Class |
 | --- | --- |
 | Incremental | ![O(n)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(n)) |
 | Instant | ![O((n²-n)/2)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{n^{2}-n}{2})) |
-| Major/minor <br>_every 10th versions major_ | t.b.d. |
-| Major/minor <br>_every 5th versions major_ | t.b.d |
+| Major/minor* <br>_every 10th versions major_ | ![O((n²/100+10,9n)/2)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{\frac{n^{2}}{100}+10,9n}{2})) |
+| Major/minor** <br>_every 5th versions major_ | ![O((n²/25+5,8n)/2)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{\frac{n^{2}}{25}&plus;5,8n}{2})) |
 
+#### *Major / minor strategy explained (major every 10th version)
+Weird? Ok, let me explain. The major/minor patching is splitted in a combination of 2 instant patching steps: instant patching of each major version and instant patching between the minor versions between two major versions.
+
+Let's analyze the variation with major versions every 10th version.
+Calculations of the major versions first:
+Instead of instant patching n versions, you need to instant patch only every 10th version, so it's ![O(((n/10)²-n/10)/2)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{(\frac{n}{10})^{2}-\frac{n}{10}}{2})) patches between the major versions.
+
+Now we need to add the patches of the minor versions. Within 2 major versions you have 11 versions in total (9 minor versions between them). So for each major version (which are ![n/10](https://latex.codecogs.com/gif.latex?\frac{n}{10}) in total) you get additional ![(11*10)/2](https://latex.codecogs.com/gif.latex?\frac{11*10}{2}=\frac{110}{2}) patches per major version.
+
+So it adds up to ![full equation](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{(\frac{n}{10})^{2}-\frac{n}{10}&plus;110*\frac{n}{10}}{2})&space;=&space;\mathcal&space;O(\frac{(\frac{n}{10})^{2}+10,9n}{2})=\mathcal&space;O(\frac{\frac{n^{2}}{100}+10,9n}{2})) patches in total.
+<br><br>
+
+#### **Major / minor strategy explained (major every 5th version)
+Let's do the same thing with a major version every 5 patches. That gives us ![O(((n/5)²-n/5)/2)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{(\frac{n}{5})^{2}-\frac{n}{5}}{2})) patches between the major versions. That is a lot more compared to the previous variation. But now you need less patches between the minor versions: ![(6*5)/2](https://latex.codecogs.com/gif.latex?\frac{6*5}{2}=\frac{30}{2}) patches per major version.
+
+This time it adds up to ![full equation](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{(\frac{n}{5})^{2}-\frac{n}{5}&plus;30*\frac{n}{5}}{2})&space;=&space;\mathcal&space;O(\frac{(\frac{n}{5})^{2}&plus;5,8n}{2})=\mathcal&space;O(\frac{\frac{n^{2}}{25}&plus;5,8n}{2})) patches in total.
+
+<br>
 
 ### Raw numbers
 The following shows some calculations of different strategies for unidirectional patching. For bidirectional patching, just double the numbers.
