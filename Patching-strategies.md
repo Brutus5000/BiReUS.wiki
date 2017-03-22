@@ -24,6 +24,29 @@ The builtin strategies are:
   * minor versions can only be instant-patched between two major versions
 
 # Number crunching
+
+## How many patches does the client need?
+
+With **instant patching** you always need **exactly 1 patch**.
+
+With **incremental patching** the client needs to apply **every patch** between version X to version Y.
+Examples:
+* To patch from version 14 to 15 you need to apply 1 patch.
+* To patch from version 14 to 36 you need to apply 22 patches.
+
+
+The most interesting case is **major/minor patching**. This needs a **maximum of 3 patches** in any case! Furthermore as long as you stay closely near the current patch you usually need only 1 patch, sometimes 2 patches. 3 patches in is only required in cases where you make versions bumps where you skip more than 2 major versions.
+
+Let's see an example with a major version for every 10th patch.
+* To upgrade to any version until the next major patch you need only 1 patch
+  * i.e. from version 1-9 to 10 there is always a direct patch to version 10
+* To upgrade to any minor version after the next major version you need exactly 2 patches.
+  * i.e. from version 1-9 to any version 11-19 you first patch to version 10 and then directly to the next minor patch.
+* To upgrade from any version to minor versions with more than 1 major version difference you need exactly 3 patches
+  * i.e. to patch from version 1-9 to 91-99 you first you patch to version 10. Then you can patch from version 10 to 90 directly. From there you can directly patch to version 91-99.
+
+
+## Raw numbers
 The following shows some calculations of different strategies for unidirectional patching. For bidirectional patching, just double the numbers.
 
 <table>
