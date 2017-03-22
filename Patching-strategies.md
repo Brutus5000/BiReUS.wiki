@@ -45,8 +45,20 @@ Let's see an example with a major version for every 10th patch.
 * To upgrade from any version to minor versions with more than 1 major version difference you need exactly 3 patches
   * i.e. to patch from version 1-9 to 91-99 you first you patch to version 10. Then you can patch from version 10 to 90 directly. From there you can directly patch to version 91-99.
 
+## How many patches does the server create?
 
-## Raw numbers
+### Theory
+If we abstract from some specialties like the first version not requiring a patch, we can calculate the upper bound (and as you will see it's very near the real numbers).
+
+| Strategy | Complexity Class |
+| --- | --- |
+| Incremental | ![O(n)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(n)) |
+| Instant | ![O((n²-n)/2)](https://latex.codecogs.com/gif.latex?\mathcal&space;O(\frac{n^{2}-n}{2})) |
+| Major/minor <br>_every 10th versions major_ | t.b.d. |
+| Major/minor <br>_every 5th versions major_ | t.b.d |
+
+
+### Raw numbers
 The following shows some calculations of different strategies for unidirectional patching. For bidirectional patching, just double the numbers.
 
 <table>
