@@ -35,7 +35,7 @@ Examples:
 * To patch from version 14 to 36 you need to apply 22 patches.
 
 
-The most interesting case is **major/minor patching**. This needs a **maximum of 3 patches** in any case! Furthermore as long as you stay closely near the current patch you usually need only 1 patch, sometimes 2 patches. 3 patches in is only required in cases where you make versions bumps where you skip more than 2 major versions.
+The most interesting case is **major/minor patching**. This needs a **maximum of 3 patches** in any case! Furthermore as long as you stay closely near the current patch you usually need only 1 patch, sometimes 2 patches. 3 patches are only required in cases where you make versions bumps where you skip more than 2 major versions.
 
 Let's see an example with a major version for every 10th patch.
 * To upgrade to any version until the next major patch you need only 1 patch
