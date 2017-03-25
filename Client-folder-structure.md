@@ -3,5 +3,6 @@ Here is the basic folder structure:
 
 * \<content> (any files and folders)
 * .bireus
-  * info.json (containing url, latest_version, current_version)
+  * [[info.json|info.json-specification]]
+  * versions.gml (a graph file that contains the patches between all versions)
   * \<version source>\_to\_\<version target>.tar.xz (many files that have been downloaded from server)
