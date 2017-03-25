@@ -2,7 +2,7 @@ The server can handle many repositories at once.
 Here is the basic server folder structure:
 
 * \<Named Repository r>
-  * info.json (contains url, latest_version)
+  * [[info.json|info.json-specification]]
   * versions.gml (a graph file that contains the patches between all versions)
   * latest.tar.xz (content of the latest version in one compressed file)
   * \_\_patches__
