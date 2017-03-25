@@ -5,9 +5,8 @@ Welcome to the BiReUS wiki!
 
 ## Technical specification
 * File format
-  * [[.bireus (Client)|.bireus-file-specification]]
-  * [[info.json (Client)|info.json-client-specification]]
-  * [[info.json (Server)|info.json-server-specification]]
+  * [[.bireus|.bireus-file-specification]]
+  * [[info.json|info.json-specification]]
 * Folder structure
   * [[Client|Client-folder-structure]]
   * [[Server|Server-folder-structure]]
