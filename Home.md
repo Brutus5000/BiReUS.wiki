@@ -3,6 +3,11 @@ Welcome to the BiReUS wiki!
 ## Manual
 * Introduction to [[patching strategies|Patching-strategies]]
 
+## Integration
+* [[Embed BiReUS client|Embed-client-into-3rd-party-applications]] into your own application
+* [[Embed BiReUS server|Embed-server-into-3rd-party-applications]] into your own application
+* Extend BiReUS with [[your own patching strategies|Add new patching strategies]]
+
 ## Technical specification
 * File format
   * [[.bireus|.bireus-file-specification]]
