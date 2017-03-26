@@ -16,7 +16,7 @@ BiReUS comes with a defined set of patching strategies, that you need to set whe
 
 The builtin strategies are:
 * Incremental patching
-* Full instant patching (every patch to every patch)
+* Full instant patching (one patch for every version to any other version)
 * Major/minor patching
   * every 10th version is a "major" version
   * you can instant patch from any major version to any other major version
