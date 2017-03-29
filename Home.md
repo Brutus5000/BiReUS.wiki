@@ -2,6 +2,7 @@ Welcome to the BiReUS wiki!
 
 ## Manual
 * Introduction to [[patching strategies|Patching-strategies]]
+* [[Frequently asked questions]]
 
 ## Integration
 * [[Embed BiReUS client|Embed-client-into-3rd-party-applications]] into your own application
